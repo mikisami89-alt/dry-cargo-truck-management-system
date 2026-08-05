@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "IBM Plex Sans Condensed", ui-sans-serif, sans-serif;
+
+  /* Bright consumer-enterprise palette */
+  --color-brand-red: #ef4444;
+  --color-brand-red-dark: #dc2626;
+  --color-brand-red-soft: #fee2e2;
+  --color-brand-purple: #a855f7;
+  --color-brand-blue: #2563eb;
+  --color-brand-blue-dark: #1d4ed8;
+  --color-brand-sky: #0ea5e9;
+  --color-navy: #1f2937;
+  --color-charcoal: #374151;
+  --color-section-gray: #f3f4f6;
+
+  --shadow-card: 0 4px 20px -4px rgba(15, 23, 42, 0.06);
+  --shadow-card-hover: 0 12px 32px -8px rgba(15, 23, 42, 0.1);
+
+  --color-void: #0a0c10;
+  --color-ink: #11141b;
+  --color-graphite: #161b24;
+  --color-slate: #1c2330;
+  --color-panel: #222a3a;
+  --color-mist: #8b95a8;
+  --color-fog: #c5cedc;
+  --color-signal: #5eead4;
+  --color-signal-soft: rgba(94, 234, 212, 0.14);
+  --color-beam: #7dd3fc;
+  --color-beam-soft: rgba(125, 211, 252, 0.12);
+  --color-line: rgba(148, 163, 184, 0.12);
+  --color-glow: rgba(94, 234, 212, 0.35);
+}
+
+@utility shadow-card {
+  box-shadow: var(--shadow-card);
+}
+
+@utility shadow-card-hover {
+  box-shadow: var(--shadow-card-hover);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+}

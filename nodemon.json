@@ -1,0 +1,17 @@
+{
+  "watch": [
+    "server.js",
+    "src",
+    "routes",
+    "controllers",
+    "services",
+    "middleware",
+    "models",
+    "config"
+  ],
+  "ext": "js,ts,mjs",
+  "exec": "tsx server.js",
+  "delay": 1500,
+  "signal": "SIGTERM",
+  "restartable": "rs"
+}

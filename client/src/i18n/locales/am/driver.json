@@ -1,0 +1,52 @@
+{
+    "dashboard": {
+        "title": "የአሽከርካሪ ዳሽቦርድ",
+        "subtitle": "ማድረሻዎችዎን ያስተዳድሩ እና የካርጎ ስራዎችን ይከታተሉ",
+        "welcome": "እንኳን ደህና መጡ"
+    },
+    "deliveries": {
+        "title": "የእኔ ማድረሻዎች",
+        "assigned": "የተመደቡ ማድረሻዎች",
+        "inProgress": "በሂደት ላይ",
+        "completed": "የተጠናቀቁ",
+        "pending": "በመጠባበቅ ላይ",
+        "noDeliveries": "ምንም ማድረሻ አልተመደበም",
+        "waitingForAssignment": "ለምደባ በመጠባበቅ ላይ"
+    },
+    "delivery": {
+        "customer": "ደንበኛ",
+        "cargo": "ካርጎ",
+        "pickup": "መውሰጃ",
+        "destination": "መድረሻ",
+        "loadingDate": "የመጫኛ ቀን",
+        "deliveryDate": "የማድረሻ ቀን",
+        "truck": "የተመደበ መኪና",
+        "status": "ሁኔታ",
+        "confirmLoading": "መጫንን አረጋግጥ",
+        "confirmUnloading": "ማውረድን አረጋግጥ",
+        "loadingConfirmed": "መጫን ተረጋግጧል",
+        "unloadingConfirmed": "ማውረድ ተረጋግጧል"
+    },
+    "truck": {
+        "myTruck": "የእኔ መኪና",
+        "truckNumber": "የመኪና ቁጥር",
+        "capacity": "አቅም",
+        "status": "ሁኔታ",
+        "rfidStatus": "የአርኤፍአይዲ ሁኔታ",
+        "lastScan": "የመጨረሻ ስካን",
+        "noTruckAssigned": "ምንም መኪና አልተመደበም"
+    },
+    "notifications": {
+        "title": "የእኔ ማድረሻዎች",
+        "newAssignment": "አዲስ የካርጎ ምደባ",
+        "inTransit": "ካርጎ በመጓጓዝ ላይ",
+        "readyForLoading": "ለመጫን ዝግጁ",
+        "noDeliveries": "ንቁ ማድረሻዎች የሉም"
+    },
+    "stats": {
+        "totalDeliveries": "ጠቅላላ ማድረሻዎች",
+        "activeDeliveries": "ንቁ",
+        "completedToday": "ዛሬ የተጠናቀቁ",
+        "rating": "ደረጃ"
+    }
+}

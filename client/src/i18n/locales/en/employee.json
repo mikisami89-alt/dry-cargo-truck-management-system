@@ -1,0 +1,78 @@
+{
+    "dashboard": {
+        "title": "RFID Operations Control Center",
+        "subtitle": "Monitor onboarding operations, RFID synchronization, cargo verification, and live transport activity in real time.",
+        "welcome": "Operations Control"
+    },
+    "badges": {
+        "rfidActive": "RFID Active",
+        "live": "LIVE",
+        "connecting": "CONNECTING",
+        "offline": "OFFLINE",
+        "dead": "DEAD",
+        "truckVerification": "Truck Verification",
+        "operationsOnline": "Operations Online"
+    },
+    "stats": {
+        "pendingBookings": "Pending Bookings",
+        "approvedBookings": "Approved Bookings",
+        "trucksInYard": "Trucks In Yard",
+        "totalRfidScans": "Total RFID Scans"
+    },
+    "bookings": {
+        "title": "Pending Bookings",
+        "awaitingApproval": "Awaiting Approval",
+        "noBookings": "No pending bookings at the moment",
+        "allProcessed": "All bookings have been processed",
+        "accept": "Accept Booking",
+        "reject": "Reject",
+        "view": "View Details"
+    },
+    "rfid": {
+        "title": "RFID Scan Log",
+        "subtitle": "Newest scans on top · live via Socket.IO",
+        "totalScans": "Total Scans",
+        "noScans": "No RFID scans yet",
+        "waiting": "Waiting for truck RFID activity...",
+        "entered": "ENTERED",
+        "exited": "EXITED",
+        "truckNumber": "Truck Number",
+        "timestamp": "Timestamp",
+        "status": "Status"
+    },
+    "reviews": {
+        "title": "Cargo Verification Reviews",
+        "subtitle": "Monitor customer feedback and delivery verification",
+        "avgRating": "Avg Rating",
+        "totalReviews": "Total Reviews",
+        "verified": "Verified",
+        "completed": "Completed",
+        "satisfaction": "Satisfaction",
+        "searchPlaceholder": "Search customer, truck, driver...",
+        "filterAll": "All Ratings",
+        "filter5": "5 Stars",
+        "filter4": "4 Stars",
+        "filter3": "3 Stars",
+        "filterLow": "Below 3 Stars",
+        "noReviews": "No reviews found",
+        "loading": "Loading reviews...",
+        "customer": "Customer",
+        "truck": "Truck",
+        "driver": "Driver",
+        "cargo": "Cargo",
+        "route": "Route",
+        "loaded": "Loaded",
+        "unloaded": "Unloaded"
+    },
+    "system": {
+        "title": "System Status",
+        "rfidSystem": "RFID System",
+        "comPort": "COM11 Port",
+        "socketStatus": "Socket Status",
+        "operations": "Operations",
+        "active": "ACTIVE",
+        "connected": "CONNECTED",
+        "online": "ONLINE",
+        "lastHeartbeat": "Last heartbeat"
+    }
+}

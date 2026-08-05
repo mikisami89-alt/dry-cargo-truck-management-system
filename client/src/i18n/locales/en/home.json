@@ -1,0 +1,86 @@
+{
+    "platformName": "Dry Cargo Onboarding Management System",
+    "nav": {
+        "home": "Home",
+        "fleet": "Fleet Operations",
+        "cargo": "Cargo Tracking",
+        "searchPlaceholder": "Search platform…"
+    },
+    "hero": {
+        "title": "Dry Cargo Onboarding Management Platform",
+        "subtitle": "RFID-powered onboarding, cargo tracking, and logistics coordination",
+        "searchPlaceholder": "Search truck IDs, RFID tags, cargo manifests, onboarding requests",
+        "search": "Search"
+    },
+    "features": {
+        "rfid": {
+            "title": "RFID Automation",
+            "desc": "Gate-level scan verification and instant fleet status updates."
+        },
+        "secure": {
+            "title": "Secure Cargo Operations",
+            "desc": "Role-based access with auditable manifests and bookings."
+        },
+        "live": {
+            "title": "Live Fleet Visibility",
+            "desc": "Real-time truck availability and operational dashboards."
+        }
+    },
+    "categories": {
+        "title": "Operations Categories",
+        "viewAll": "View all categories",
+        "items": [
+            {
+                "title": "Truck Onboarding",
+                "desc": "Register and verify fleet units"
+            },
+            {
+                "title": "RFID Verification",
+                "desc": "Automated gate scan workflows"
+            },
+            {
+                "title": "Cargo Tracking",
+                "desc": "End-to-end shipment visibility"
+            },
+            {
+                "title": "Fleet Monitoring",
+                "desc": "Capacity and status oversight"
+            },
+            {
+                "title": "Driver Management",
+                "desc": "Assignments and performance"
+            },
+            {
+                "title": "Analytics Dashboard",
+                "desc": "KPIs and operational insights"
+            }
+        ]
+    },
+    "operations": {
+        "title": "Featured Operations",
+        "viewAll": "View all",
+        "processing": "Avg. processing",
+        "rating": "Activity",
+        "active": "Active",
+        "busy": "High load"
+    },
+    "fleet": {
+        "title": "Featured Fleet",
+        "viewAll": "View all fleet",
+        "capacity": "Capacity",
+        "verified": "RFID Verified",
+        "tons": "tons",
+        "loading": "Loading fleet data…",
+        "empty": "No fleet units available right now."
+    },
+    "cta": {
+        "title": "Ready to modernize your dry cargo operations?",
+        "subtitle": "Register fleet, begin onboarding, and monitor cargo from one enterprise platform.",
+        "register": "Register",
+        "browse": "Browse Operations"
+    },
+    "footer": {
+        "tagline": "Enterprise RFID logistics for dry cargo onboarding.",
+        "rights": "All rights reserved."
+    }
+}

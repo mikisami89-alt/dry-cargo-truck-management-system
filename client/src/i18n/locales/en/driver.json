@@ -1,0 +1,52 @@
+{
+    "dashboard": {
+        "title": "Driver Dashboard",
+        "subtitle": "Manage your deliveries and track cargo operations",
+        "welcome": "Welcome"
+    },
+    "deliveries": {
+        "title": "My Deliveries",
+        "assigned": "Assigned Deliveries",
+        "inProgress": "In Progress",
+        "completed": "Completed",
+        "pending": "Pending",
+        "noDeliveries": "No deliveries assigned",
+        "waitingForAssignment": "Waiting for assignment"
+    },
+    "delivery": {
+        "customer": "Customer",
+        "cargo": "Cargo",
+        "pickup": "Pickup",
+        "destination": "Destination",
+        "loadingDate": "Loading Date",
+        "deliveryDate": "Delivery Date",
+        "truck": "Assigned Truck",
+        "status": "Status",
+        "confirmLoading": "Confirm Loading",
+        "confirmUnloading": "Confirm Unloading",
+        "loadingConfirmed": "Loading Confirmed",
+        "unloadingConfirmed": "Unloading Confirmed"
+    },
+    "truck": {
+        "myTruck": "My Truck",
+        "truckNumber": "Truck Number",
+        "capacity": "Capacity",
+        "status": "Status",
+        "rfidStatus": "RFID Status",
+        "lastScan": "Last Scan",
+        "noTruckAssigned": "No truck assigned"
+    },
+    "notifications": {
+        "title": "My Deliveries",
+        "newAssignment": "New Cargo Assignment",
+        "inTransit": "Cargo In Transit",
+        "readyForLoading": "Ready for Loading",
+        "noDeliveries": "No active deliveries"
+    },
+    "stats": {
+        "totalDeliveries": "Total Deliveries",
+        "activeDeliveries": "Active",
+        "completedToday": "Completed Today",
+        "rating": "Rating"
+    }
+}

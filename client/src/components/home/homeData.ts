@@ -1,0 +1,38 @@
+export const featuredOperations = [
+  {
+    id: "onboarding",
+    name: "Fleet Onboarding Center",
+    description: "Register trucks, assign RFID tags, and validate gate readiness.",
+    rating: 4.9,
+    processing: "12 min",
+    status: "active" as const,
+    gradient: "from-[#1E40AF]/90 to-[#14B8A6]/90",
+  },
+  {
+    id: "rfid-gate",
+    name: "RFID Gate Operations",
+    description: "Automated entry/exit scans with live status propagation.",
+    rating: 4.8,
+    processing: "2 min",
+    status: "active" as const,
+    gradient: "from-[#1E40AF]/85 to-[#14B8A6]/95",
+  },
+  {
+    id: "cargo-hub",
+    name: "Cargo Manifest Hub",
+    description: "Secure booking workflows and shipment coordination.",
+    rating: 4.7,
+    processing: "25 min",
+    status: "busy" as const,
+    gradient: "from-[#1E40AF]/80 to-[#14B8A6]/85",
+  },
+  {
+    id: "driver-dispatch",
+    name: "Driver Dispatch Office",
+    description: "Assignment routing, acceptance, and performance tracking.",
+    rating: 4.6,
+    processing: "18 min",
+    status: "active" as const,
+    gradient: "from-[#1E40AF]/88 to-[#14B8A6]/88",
+  },
+];

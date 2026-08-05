@@ -1,0 +1,93 @@
+{
+    "dashboard": {
+        "title": "Admin Dashboard",
+        "subtitle": "Monitor fleet assignments, driver allocations, and personnel operations with real-time RFID tracking",
+        "welcome": "Admin Control Center"
+    },
+    "stats": {
+        "totalTrucks": "Total Trucks",
+        "activeTrucks": "Active Trucks",
+        "totalDrivers": "Total Drivers",
+        "activeDrivers": "Active Drivers",
+        "totalBookings": "Total Bookings",
+        "pendingBookings": "Pending",
+        "completedBookings": "Completed",
+        "totalRevenue": "Total Revenue"
+    },
+    "trucks": {
+        "title": "Fleet Management",
+        "addTruck": "Add Truck",
+        "editTruck": "Edit Truck",
+        "deleteTruck": "Delete Truck",
+        "truckNumber": "Truck Number",
+        "capacity": "Capacity",
+        "status": "Status",
+        "ownership": "Ownership",
+        "driver": "Driver",
+        "assigned": "ASSIGNED",
+        "unassigned": "UNASSIGNED",
+        "rfidMonitoring": "RFID Monitoring",
+        "noTrucks": "No trucks available",
+        "addFirst": "Add your first truck"
+    },
+    "drivers": {
+        "title": "Driver Management",
+        "addDriver": "Add Driver",
+        "editDriver": "Edit Driver",
+        "deleteDriver": "Delete Driver",
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone",
+        "status": "Status",
+        "assignedTruck": "Assigned Truck",
+        "totalDeliveries": "Total Deliveries",
+        "rating": "Rating",
+        "noDrivers": "No drivers available",
+        "addFirst": "Add your first driver"
+    },
+    "bookings": {
+        "title": "Booking Management",
+        "viewAll": "View All Bookings",
+        "pending": "Pending",
+        "approved": "Approved",
+        "inTransit": "In Transit",
+        "completed": "Completed",
+        "cancelled": "Cancelled",
+        "customer": "Customer",
+        "cargo": "Cargo",
+        "pickup": "Pickup",
+        "destination": "Destination",
+        "truck": "Truck",
+        "driver": "Driver",
+        "status": "Status",
+        "actions": "Actions"
+    },
+    "users": {
+        "title": "User Management",
+        "addUser": "Add User",
+        "editUser": "Edit User",
+        "deleteUser": "Delete User",
+        "name": "Name",
+        "email": "Email",
+        "role": "Role",
+        "status": "Status",
+        "lastLogin": "Last Login",
+        "actions": "Actions"
+    },
+    "analytics": {
+        "title": "Analytics & Reports",
+        "overview": "Overview",
+        "performance": "Performance",
+        "revenue": "Revenue",
+        "trends": "Trends",
+        "exportReport": "Export Report"
+    },
+    "settings": {
+        "title": "System Settings",
+        "general": "General",
+        "security": "Security",
+        "notifications": "Notifications",
+        "integrations": "Integrations",
+        "backup": "Backup & Restore"
+    }
+}

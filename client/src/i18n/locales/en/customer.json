@@ -1,0 +1,48 @@
+{
+    "dashboard": {
+        "title": "Customer Dashboard",
+        "subtitle": "Manage your cargo bookings and track deliveries",
+        "welcome": "Welcome back"
+    },
+    "bookings": {
+        "title": "My Bookings",
+        "newBooking": "New Booking",
+        "viewAll": "View All Bookings",
+        "pending": "Pending Bookings",
+        "active": "Active Deliveries",
+        "completed": "Completed",
+        "cancelled": "Cancelled",
+        "noBookings": "No bookings found",
+        "createFirst": "Create your first booking"
+    },
+    "booking": {
+        "cargoDetails": "Cargo Details",
+        "pickupLocation": "Pickup Location",
+        "destination": "Destination",
+        "preferredDate": "Preferred Loading Date",
+        "truckType": "Truck Type",
+        "capacity": "Capacity Required",
+        "specialInstructions": "Special Instructions",
+        "status": "Status",
+        "assignedTruck": "Assigned Truck",
+        "assignedDriver": "Assigned Driver",
+        "estimatedDelivery": "Estimated Delivery",
+        "trackingNumber": "Tracking Number"
+    },
+    "rating": {
+        "title": "Rate Your Experience",
+        "rateDelivery": "Rate Delivery",
+        "yourRating": "Your Rating",
+        "comment": "Comment",
+        "commentPlaceholder": "Share your experience...",
+        "submit": "Submit Rating",
+        "thankYou": "Thank you for your feedback!",
+        "alreadyRated": "You have already rated this delivery"
+    },
+    "stats": {
+        "totalBookings": "Total Bookings",
+        "activeDeliveries": "Active Deliveries",
+        "completedDeliveries": "Completed",
+        "averageRating": "Average Rating"
+    }
+}

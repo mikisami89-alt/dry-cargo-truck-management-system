@@ -1,0 +1,93 @@
+{
+    "dashboard": {
+        "title": "የአስተዳዳሪ ዳሽቦርድ",
+        "subtitle": "የመኪና ምደባዎችን፣ የአሽከርካሪ ምደባዎችን እና የሰራተኛ ስራዎችን በቀጥታ አርኤፍአይዲ ክትትል ይከታተሉ",
+        "welcome": "የአስተዳዳሪ ቁጥጥር ማእከል"
+    },
+    "stats": {
+        "totalTrucks": "ጠቅላላ መኪናዎች",
+        "activeTrucks": "ንቁ መኪናዎች",
+        "totalDrivers": "ጠቅላላ አሽከርካሪዎች",
+        "activeDrivers": "ንቁ አሽከርካሪዎች",
+        "totalBookings": "ጠቅላላ ቦታ ማስያዞች",
+        "pendingBookings": "በመጠባበቅ ላይ",
+        "completedBookings": "የተጠናቀቁ",
+        "totalRevenue": "ጠቅላላ ገቢ"
+    },
+    "trucks": {
+        "title": "የመኪና አስተዳደር",
+        "addTruck": "መኪና ጨምር",
+        "editTruck": "መኪና አርትዕ",
+        "deleteTruck": "መኪና ሰርዝ",
+        "truckNumber": "የመኪና ቁጥር",
+        "capacity": "አቅም",
+        "status": "ሁኔታ",
+        "ownership": "ባለቤትነት",
+        "driver": "አሽከርካሪ",
+        "assigned": "ተመድቧል",
+        "unassigned": "አልተመደበም",
+        "rfidMonitoring": "የአርኤፍአይዲ ክትትል",
+        "noTrucks": "ምንም መኪናዎች የሉም",
+        "addFirst": "የመጀመሪያ መኪናዎን ይጨምሩ"
+    },
+    "drivers": {
+        "title": "የአሽከርካሪ አስተዳደር",
+        "addDriver": "አሽከርካሪ ጨምር",
+        "editDriver": "አሽከርካሪ አርትዕ",
+        "deleteDriver": "አሽከርካሪ ሰርዝ",
+        "name": "ስም",
+        "email": "ኢሜይል",
+        "phone": "ስልክ",
+        "status": "ሁኔታ",
+        "assignedTruck": "የተመደበ መኪና",
+        "totalDeliveries": "ጠቅላላ ማድረሻዎች",
+        "rating": "ደረጃ",
+        "noDrivers": "ምንም አሽከርካሪዎች የሉም",
+        "addFirst": "የመጀመሪያ አሽከርካሪዎን ይጨምሩ"
+    },
+    "bookings": {
+        "title": "የቦታ ማስያዝ አስተዳደር",
+        "viewAll": "ሁሉንም ቦታ ማስያዞች ይመልከቱ",
+        "pending": "በመጠባበቅ ላይ",
+        "approved": "ጸድቋል",
+        "inTransit": "በመጓጓዝ ላይ",
+        "completed": "ተጠናቋል",
+        "cancelled": "ተሰርዟል",
+        "customer": "ደንበኛ",
+        "cargo": "ካርጎ",
+        "pickup": "መውሰጃ",
+        "destination": "መድረሻ",
+        "truck": "መኪና",
+        "driver": "አሽከርካሪ",
+        "status": "ሁኔታ",
+        "actions": "ድርጊቶች"
+    },
+    "users": {
+        "title": "የተጠቃሚ አስተዳደር",
+        "addUser": "ተጠቃሚ ጨምር",
+        "editUser": "ተጠቃሚ አርትዕ",
+        "deleteUser": "ተጠቃሚ ሰርዝ",
+        "name": "ስም",
+        "email": "ኢሜይል",
+        "role": "ሚና",
+        "status": "ሁኔታ",
+        "lastLogin": "የመጨረሻ መግቢያ",
+        "actions": "ድርጊቶች"
+    },
+    "analytics": {
+        "title": "ትንታኔዎች እና ሪፖርቶች",
+        "overview": "አጠቃላይ እይታ",
+        "performance": "አፈጻጸም",
+        "revenue": "ገቢ",
+        "trends": "አዝማሚያዎች",
+        "exportReport": "ሪፖርት ወደ ውጭ ላክ"
+    },
+    "settings": {
+        "title": "የስርዓት ቅንብሮች",
+        "general": "አጠቃላይ",
+        "security": "ደህንነት",
+        "notifications": "ማሳወቂያዎች",
+        "integrations": "ውህደቶች",
+        "backup": "መጠባበቂያ እና መልሶ ማቋቋም"
+    }
+}

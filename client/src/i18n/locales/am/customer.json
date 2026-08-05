@@ -1,0 +1,48 @@
+{
+    "dashboard": {
+        "title": "የደንበኛ ዳሽቦርድ",
+        "subtitle": "የካርጎ ቦታ ማስያዝዎን ያስተዳድሩ እና ማድረሻዎችን ይከታተሉ",
+        "welcome": "እንኳን ደህና መጡ"
+    },
+    "bookings": {
+        "title": "የእኔ ቦታ ማስያዞች",
+        "newBooking": "አዲስ ቦታ ማስያዝ",
+        "viewAll": "ሁሉንም ቦታ ማስያዞች ይመልከቱ",
+        "pending": "በመጠባበቅ ላይ ያሉ ቦታ ማስያዞች",
+        "active": "ንቁ ማድረሻዎች",
+        "completed": "የተጠናቀቁ",
+        "cancelled": "የተሰረዙ",
+        "noBookings": "ምንም ቦታ ማስያዝ አልተገኘም",
+        "createFirst": "የመጀመሪያ ቦታ ማስያዝዎን ይፍጠሩ"
+    },
+    "booking": {
+        "cargoDetails": "የካርጎ ዝርዝሮች",
+        "pickupLocation": "የመውሰጃ ቦታ",
+        "destination": "መድረሻ",
+        "preferredDate": "የተመረጠ የመጫኛ ቀን",
+        "truckType": "የመኪና አይነት",
+        "capacity": "የሚፈለግ አቅም",
+        "specialInstructions": "ልዩ መመሪያዎች",
+        "status": "ሁኔታ",
+        "assignedTruck": "የተመደበ መኪና",
+        "assignedDriver": "የተመደበ አሽከርካሪ",
+        "estimatedDelivery": "የሚገመተው ማድረሻ",
+        "trackingNumber": "የክትትል ቁጥር"
+    },
+    "rating": {
+        "title": "ተሞክሮዎን ይገምግሙ",
+        "rateDelivery": "ማድረሻን ይገምግሙ",
+        "yourRating": "የእርስዎ ደረጃ",
+        "comment": "አስተያየት",
+        "commentPlaceholder": "ተሞክሮዎን ያካፍሉ...",
+        "submit": "ደረጃ አስገባ",
+        "thankYou": "ለግብረ መልስዎ እናመሰግናለን!",
+        "alreadyRated": "ይህን ማድረሻ ቀድሞውኑ ደረጃ ሰጥተውታል"
+    },
+    "stats": {
+        "totalBookings": "ጠቅላላ ቦታ ማስያዞች",
+        "activeDeliveries": "ንቁ ማድረሻዎች",
+        "completedDeliveries": "የተጠናቀቁ",
+        "averageRating": "አማካይ ደረጃ"
+    }
+}

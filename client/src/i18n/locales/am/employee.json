@@ -1,0 +1,78 @@
+{
+    "dashboard": {
+        "title": "የአርኤፍአይዲ ስራዎች ቁጥጥር ማእከል",
+        "subtitle": "የማስገቢያ ስራዎችን፣ የአርኤፍአይዲ ማመሳሰልን፣ የካርጎ ማረጋገጫን እና ቀጥታ የትራንስፖርት እንቅስቃሴን በቀጥታ ይከታተሉ።",
+        "welcome": "የስራዎች ቁጥጥር"
+    },
+    "badges": {
+        "rfidActive": "አርኤፍአይዲ ንቁ",
+        "live": "ቀጥታ",
+        "connecting": "በመገናኘት ላይ",
+        "offline": "ከመስመር ውጭ",
+        "dead": "ሞቷል",
+        "truckVerification": "የመኪና ማረጋገጫ",
+        "operationsOnline": "ስራዎች በመስመር ላይ"
+    },
+    "stats": {
+        "pendingBookings": "በመጠባበቅ ላይ ያሉ ቦታ ማስያዞች",
+        "approvedBookings": "የጸደቁ ቦታ ማስያዞች",
+        "trucksInYard": "በጓሮ ውስጥ ያሉ መኪናዎች",
+        "totalRfidScans": "ጠቅላላ አርኤፍአይዲ ስካኖች"
+    },
+    "bookings": {
+        "title": "በመጠባበቅ ላይ ያሉ ቦታ ማስያዞች",
+        "awaitingApproval": "ለማጽደቅ በመጠባበቅ ላይ",
+        "noBookings": "በአሁኑ ጊዜ በመጠባበቅ ላይ ያሉ ቦታ ማስያዞች የሉም",
+        "allProcessed": "ሁሉም ቦታ ማስያዞች ተሰርተዋል",
+        "accept": "ቦታ ማስያዝን ተቀበል",
+        "reject": "ውድቅ አድርግ",
+        "view": "ዝርዝሮችን ይመልከቱ"
+    },
+    "rfid": {
+        "title": "የአርኤፍአይዲ ስካን ምዝገባ",
+        "subtitle": "አዲሶቹ ስካኖች ከላይ · በSocket.IO በኩል ቀጥታ",
+        "totalScans": "ጠቅላላ ስካኖች",
+        "noScans": "እስካሁን ምንም አርኤፍአይዲ ስካኖች የሉም",
+        "waiting": "ለመኪና አርኤፍአይዲ እንቅስቃሴ በመጠባበቅ ላይ...",
+        "entered": "ገብቷል",
+        "exited": "ወጥቷል",
+        "truckNumber": "የመኪና ቁጥር",
+        "timestamp": "የጊዜ ማህተም",
+        "status": "ሁኔታ"
+    },
+    "reviews": {
+        "title": "የካርጎ ማረጋገጫ ግምገማዎች",
+        "subtitle": "የደንበኛ ግብረ መልስ እና የማድረሻ ማረጋገጫን ይከታተሉ",
+        "avgRating": "አማካይ ደረጃ",
+        "totalReviews": "ጠቅላላ ግምገማዎች",
+        "verified": "የተረጋገጠ",
+        "completed": "የተጠናቀቀ",
+        "satisfaction": "እርካታ",
+        "searchPlaceholder": "ደንበኛ፣ መኪና፣ አሽከርካሪ ይፈልጉ...",
+        "filterAll": "ሁሉም ደረጃዎች",
+        "filter5": "5 ኮከቦች",
+        "filter4": "4 ኮከቦች",
+        "filter3": "3 ኮከቦች",
+        "filterLow": "ከ3 ኮከቦች በታች",
+        "noReviews": "ምንም ግምገማዎች አልተገኙም",
+        "loading": "ግምገማዎች በመጫን ላይ...",
+        "customer": "ደንበኛ",
+        "truck": "መኪና",
+        "driver": "አሽከርካሪ",
+        "cargo": "ካርጎ",
+        "route": "መንገድ",
+        "loaded": "ተጭኗል",
+        "unloaded": "ወርዷል"
+    },
+    "system": {
+        "title": "የስርዓት ሁኔታ",
+        "rfidSystem": "የአርኤፍአይዲ ስርዓት",
+        "comPort": "COM11 ፖርት",
+        "socketStatus": "የሶኬት ሁኔታ",
+        "operations": "ስራዎች",
+        "active": "ንቁ",
+        "connected": "ተገናኝቷል",
+        "online": "በመስመር ላይ",
+        "lastHeartbeat": "የመጨረሻ የልብ ምት"
+    }
+}
